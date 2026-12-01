@@ -118,6 +118,7 @@ print(fare_data.skew())
 <img width="1342" height="673" alt="image" src="https://github.com/user-attachments/assets/a4fa8ddd-be1e-4897-8117-20115b2b6912" />
 
 <img width="440" height="275" alt="image" src="https://github.com/user-attachments/assets/5dd46bcb-32fc-465f-9db9-913bf6a97213" />
+
 ```
 # FEATURE ENCODING - TITANIC DATASET
 
