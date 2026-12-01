@@ -180,7 +180,7 @@ print("\nEncoded Dataset Saved Successfully!")
 ```
 <img width="1182" height="827" alt="image" src="https://github.com/user-attachments/assets/e3b0816c-8c6e-403e-83f4-862a9141fa51" />
 
-**IMPLEMENTATION:
+## IMPLEMENTATION:
 
 1.The Titanic dataset is loaded using the Seaborn library.
 
