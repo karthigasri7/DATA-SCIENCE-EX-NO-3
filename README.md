@@ -180,20 +180,31 @@ print("\nEncoded Dataset Saved Successfully!")
 ```
 <img width="1182" height="827" alt="image" src="https://github.com/user-attachments/assets/e3b0816c-8c6e-403e-83f4-862a9141fa51" />
 
-IMPLEMENTATION:
+**IMPLEMENTATION:
 
-The Titanic dataset is loaded using the Seaborn library.
-The dataset is checked for missing values, zero values, and data inconsistencies.
-A copy of the original dataset is created for performing encoding operations.
-Label Encoding is applied to convert categorical gender values into numerical values.
-Ordinal Encoding is applied to convert passenger class values into ordered numerical values.
-One-Hot Encoding is performed on the embarked column to create separate binary columns for each category.
-Binary Encoding is applied to convert gender categories into binary digits.
-Frequency, Target, and Count Encoding techniques are applied to convert categorical features into numerical representations.
-Feature Transformation techniques such as Log, Reciprocal, Square Root, and Square Transformation are applied to the Fare column.
-Box-Cox and Yeo-Johnson Power Transformation methods are applied to reduce the skewness of the data.
-The transformed values are displayed using a DataFrame and visualized using a histogram.
-Finally, the encoded dataset is saved as a CSV file using the to_csv() function.
+1.The Titanic dataset is loaded using the Seaborn library.
+
+2.The dataset is checked for missing values, zero values, and data inconsistencies.
+
+3.A copy of the original dataset is created for performing encoding operations.
+
+4.Label Encoding is applied to convert categorical gender values into numerical values.
+
+5.Ordinal Encoding is applied to convert passenger class values into ordered numerical values.
+
+6.One-Hot Encoding is performed on the embarked column to create separate binary columns for each category.
+
+7.Binary Encoding is applied to convert gender categories into binary digits.
+
+8.Frequency, Target, and Count Encoding techniques are applied to convert categorical features into numerical representations.
+
+9.Feature Transformation techniques such as Log, Reciprocal, Square Root, and Square Transformation are applied to the Fare column.
+
+10.Box-Cox and Yeo-Johnson Power Transformation methods are applied to reduce the skewness of the data.
+
+11.The transformed values are displayed using a DataFrame and visualized using a histogram.
+
+12.Finally, the encoded dataset is saved as a CSV file using the to_csv() function.
 
 # RESULT:
 Thus the expirement has been excecuted successfully and the results were obtained.
